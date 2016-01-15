@@ -1,6 +1,8 @@
 Welcome to the MOE wiki!
 Install vaderSentiment
+
 Open Anaconda prompt
+
 `pip install https://github.com/cjhutto/vaderSentiment/archive/master.zip`
 
 `ipython notebook`
